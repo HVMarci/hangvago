@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(.gradlew.bat build:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(adb devices:*)",
+      "Bash(./gradlew installDebug:*)",
+      "Bash(cmd /c \"gradlew.bat installDebug\")",
+      "Bash(/c/Android/platform-tools/adb.exe devices)",
+      "Bash(JAVA_HOME=\"C:/Program Files/Java/jdk-17.0.18\" ANDROID_HOME=\"C:/Android\" PATH=\"$PATH:/c/Android/platform-tools\" ./gradlew installDebug)",
+      "Bash(JAVA_HOME=\"C:/Program Files/Java/jdk-17.0.18\" ANDROID_HOME=\"C:/Android\" ./gradlew clean)"
+    ]
+  }
+}
